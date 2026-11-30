@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conoce las unidades del Grupo Scout San Cayetano: Manada, Tropa y Clan.">
+  <title>Unidades | Grupo Scout San Cayetano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="header">
+    <div class="container navbar-container">
+      <a href="index.html" class="brand-logo" aria-label="Inicio">
+        <span class="logo-symbol">⚜️</span>
+        <div class="logo-text">
+          <span class="brand-name">San Cayetano</span>
+          <span class="brand-sub">Grupo Scout</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="nosotros.html" class="nav-link">Quiénes Somos</a></li>
+          <li><a href="unidades.html" class="nav-link active">Unidades</a></li>
+          <li><a href="especialidades.html" class="nav-link">Especialidades</a></li>
+          <li><a href="transparencia.html" class="nav-link">Transparencia</a></li>
+          <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <div class="container">
+      <div class="page-hero">
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          <span class="status-text">Tres unidades, una sola misión</span>
+        </div>
+        <h1 class="hero-title page-title">Nuestras <span class="highlight-cyan">Unidades</span></h1>
+      </div>
+
+      <div class="unit-grid">
+        <article class="unit-card">
+          <h3>Manada</h3>
+          <p>Para los jóvenes de 7 a 11 años, con actividades de juego, aventura, creatividad y primeros pasos en la vida scout.</p>
+          <ul>
+            <li>Juego limpio y cooperativo.</li>
+            <li>Exploración del entorno.</li>
+            <li>Desarrollo de la disciplina.</li>
+          </ul>
+        </article>
+
+        <article class="unit-card">
+          <h3>Tropa</h3>
+          <p>Para adolescentes de 11 a 15 años, con enfoque en el trabajo en equipo, la aventura y la responsabilidad compartida.</p>
+          <ul>
+            <li>Rutas, campamentos y desafíos.</li>
+            <li>Formación del liderazgo.</li>
+            <li>Servicio y superación personal.</li>
+          </ul>
+        </article>
+
+        <article class="unit-card">
+          <h3>Clan</h3>
+          <p>Para jóvenes de 15 a 18 años, donde se fortalece la autonomía, la planificación y el liderazgo con mayor profundidad.</p>
+          <ul>
+            <li>Proyectos de servicio.</li>
+            <li>Desarrollo de la identidad scout.</li>
+            <li>Preparación para la vida adulta.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
